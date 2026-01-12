@@ -6,16 +6,16 @@ signed main() {
     int T;
     cin >> T;
     while (T--) {
-        int n, m;
-        cin >> n >> m;
+        int n;
+        cin >> n;
         vector<int> a(n);
-        for (int i = 0; i < n; i++) {
+        vector<int> last()
+        vector<int> ans(n - 1, 0);
+        for (int i = 0; i < n; i++)
             cin >> a[i];
-        }
-        double sum = 0;
-        for (int i = 0; i < n; i++) {
-            sum += (double)1 / (a[i] * a[(i + 1) % n] / __gcd(a[i], a[(i + 1) % n]));
-            cout << sum << endl;
+        for (int i = 1; i < n; i++) {
+            int num = abs(a[i] - a[i - 1]);
+
         }
     }
     return 0;
